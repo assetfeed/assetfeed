@@ -1,0 +1,16 @@
+{
+  "name": "assetfeed",
+  "version": "0.0.1",
+  "description": "Official JavaScript/TypeScript SDK for AssetFeed — AI market intelligence for crypto and stocks. First release in progress.",
+  "homepage": "https://assetfeed.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/assetfeed/assetfeed.git",
+    "directory": "packages/js"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ]
+}
