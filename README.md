@@ -14,5 +14,5 @@ data to AI agents — are in progress.
 
 ## Links
 
-- Product: [assetfeed.com](https://assetfeed.com)
+- Product: [assetfeed.com](https://assetfeed.com?utm_source=assetfeed&utm_medium=readme)
 - Questions and requests: [open an issue](https://github.com/assetfeed/assetfeed/issues)
